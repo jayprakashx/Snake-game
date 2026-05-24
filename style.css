@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+html,body{
+    height: 100%;
+    width: 100%;
+}
+:root{
+    /* colour variables */
+    --background-primary-colour: rgb(38, 38, 38);
+    --text-primary-colour: rgb(227, 226, 226);
+    --text-secondary-colour: rgb(90, 8, 8);
+
+    /* spacing variables*/
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl:40px;
+    --space--3xl: 48px;
+
+    /*Border colour*/
+    --border-primary-colour: rgb(227, 226, 226);
+
+    /*Border radious*/
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 12px;
+    --border-radius-xl: 16px;
+    --border-radius-2xl: 20px;
+    --border-radius-3xl: 24px;
+    
+
+}
+html{
+    background-color: var(--background-primary-colour);
+    color: var(--text-primary-colour);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+main,section{
+    height: 100%;
+    width: 100%;
+}
+section{
+    padding: var(--space-2xl);
+    display: flex;
+    flex-direction: column;
+    gap:var(--space-lg)
+}
+.Infos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+}
+.info{
+    padding: var(--space-sm)   var(--space-md);
+    border: 1px solid var(--border-primary-colour);
+    border-radius: var(--border-radius-sm);
+}
+.Time{
+    padding: var(--space-sm)   var(--space-md);
+    border: 1px solid var(--border-primary-colour);
+    border-radius: var(--border-radius-sm);
+}
+.score{
+    padding: var(--space-sm)   var(--space-md);
+    border: 1px solid var(--border-primary-colour);
+    border-radius: var(--border-radius-sm);
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(30px,1fr));
+    grid-template-rows: repeat(auto-fill,minmax(30px,1fr));
+    flex-grow: 1;
+    border: 1px solid var(--border-primary-colour);
+    border-radius: var(--border-radius-sm);
+    background-color: var(--background-primary-colour);
+}
+/* This gives each block inside the grid a dark border line so they appear on screen */
+.block {
+    border: 1px solid rgb(50, 50, 50); /* Subtle grey border lines */
+    width: 100%;
+    height: 100%;
+}
+.snake-body{
+    background-color: rgb(80, 233, 80);
+    border-radius: 4px;
+}
+.food{
+    background-color: rgb(233, 80, 80);
+    border-radius: 50%;
+}   
